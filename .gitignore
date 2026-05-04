@@ -1,0 +1,37 @@
+# Visual Studio 빌드 결과물 및 임시 파일
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio 개인 설정 및 캐시
+.vs/
+*.user
+*.suo
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.cache
+*.db
+
+# MFC/C++ 빌드 관련 상세 확장자
+*.obj
+*.pch
+*.tlog
+*.lastbuildstate
+*.idb
+*.pdb
+*.ilk
+*.res
+*.lnp
+*.exp
+*.lib
+*.exe
+*.recipe
+*.log
+
+# 기타 임시 파일
+ipch/
